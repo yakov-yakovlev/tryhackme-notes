@@ -18,3 +18,8 @@ I work as a NOC Specialist at Bezeq, I have Cisco CCNA, and I am studying for CC
 
 ## How I use this repo
 After each room I write what I learned, useful commands, and questions I still have.
+
+## Completed rooms
+- Security Analyst Intro (SOC Level 1) — completed 25 December 2026 — [Investigation report](security-analyst-intro-report.md)
+
+
